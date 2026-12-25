@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TAKEFORWARDは、ゴムホース類や各種パッキンなどで、ものづくりの現場を支える工業系商社です。">
+  <title>TAKEFORWARD | ものづくりの未来へ、共に歩む</title>
+  <style>
+    :root { --navy:#082d60; --blue:#1768b2; --pale:#edf4fb; --ink:#142b48; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:"Yu Gothic","Meiryo",sans-serif; color:var(--ink); background:#fff; }
+    a { color:inherit; text-decoration:none; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 5%; background:white; }
+    .logo { display:flex; align-items:center; gap:14px; color:var(--navy); font-weight:800; font-size:clamp(22px,3vw,36px); letter-spacing:-1px; }
+    .mark { width:46px; height:36px; position:relative; display:inline-block; }
+    .mark:before,.mark:after { content:""; position:absolute; width:29px; height:16px; background:var(--blue); transform:skew(-35deg); }
+    .mark:before { top:1px; left:5px; } .mark:after { bottom:1px; right:3px; background:var(--navy); }
+    nav { display:flex; gap:clamp(12px,2.5vw,38px); font-size:15px; font-weight:700; }
+    nav a:hover { color:var(--blue); }
+    .hero { min-height:390px; display:grid; grid-template-columns:1fr 1fr; align-items:center; padding:60px 5%; background:linear-gradient(100deg,#edf4fc 0%,#e2edf9 48%,#c7d8eb 100%); overflow:hidden; }
+    .hero h1 { color:var(--navy); font-size:clamp(38px,5.3vw,72px); font-style:italic; margin:0 0 18px; letter-spacing:-2px; }
+    .hero h2 { font-size:clamp(23px,3vw,39px); margin:0 0 25px; color:var(--navy); }
+    .hero p { font-size:clamp(16px,1.7vw,21px); line-height:1.8; margin:0; }
+    .hero-visual { display:flex; justify-content:center; align-items:center; }
+    .hose-art { width:min(100%,520px); height:260px; position:relative; }
+    .hose { position:absolute; right:0; width:90%; height:48px; border-radius:30px; background:linear-gradient(180deg,#404b58,#101a27 45%,#303b49); box-shadow:0 15px 20px #61758b55; transform:rotate(-13deg); }
+    .hose:nth-child(1){top:45px}.hose:nth-child(2){top:110px;right:10%}.hose:nth-child(3){top:175px;right:18%}
+    .fitting { position:absolute; right:4%; top:32px; width:82px; height:67px; border-radius:12px; background:linear-gradient(90deg,#8796a8,#e7edf3,#778697); border:5px solid #657487; transform:rotate(-13deg); }
+    section { padding:58px 5%; }
+    .section-title { margin:0 0 28px; font-size:30px; color:var(--navy); }
+    .products { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+    .product { min-height:220px; padding:28px; background:var(--pale); display:flex; align-items:center; justify-content:space-between; gap:16px; border:1px solid #dce7f3; }
+    .product h3 { margin:0 0 12px; font-size:25px; color:var(--navy); }
+    .product p { margin:0; line-height:1.8; }
+    .product-visual { flex:0 0 38%; min-height:120px; position:relative; }
+    .rubber-roll { height:45px; width:100%; border-radius:30px; background:linear-gradient(#3c4857,#101b28); margin:12px 0; box-shadow:0 8px 12px #0002; }
+    .gasket { width:88px; height:88px; border:20px solid #273543; border-radius:50%; margin:auto; box-shadow:inset 0 0 0 3px #586574; }
+    .about { background:#f7f9fc; text-align:center; }
+    .about p { max-width:760px; margin:0 auto; line-height:2; font-size:17px; }
+    .contact { background:var(--navy); color:white; text-align:center; padding:42px 5%; }
+    .contact h2 { margin:0 0 12px; font-size:28px; }
+    .contact p { margin:0 0 22px; }
+    .contact a { display:inline-block; background:white; color:var(--navy); font-weight:bold; padding:14px 30px; border-radius:3px; }
+    footer { padding:22px 5%; text-align:center; font-size:13px; color:#718096; }
+    @media(max-width:700px) {
+      header { flex-direction:column; padding:18px 4%; }
+      nav { flex-wrap:wrap; justify-content:center; gap:14px 20px; }
+      .hero { grid-template-columns:1fr; padding:42px 6%; }
+      .hero-visual { margin-top:20px; }
+      .hose-art { height:200px; }
+      .products { grid-template-columns:1fr; }
+      .product { min-height:190px; }
+      section { padding:42px 5%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true"></span>TAKEFORWARD</a>
+    <nav aria-label="メインメニュー">
+      <a href="#top">ホーム</a><a href="#business">事業内容</a><a href="#products">取扱商品</a><a href="#about">会社案内</a><a href="#contact">お問い合わせ</a>
+    </nav>
+  </header>
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>TAKEFORWARD</h1>
+        <h2>ものづくりの未来へ、共に歩む</h2>
+        <p>ゴムホース類・各種パッキンなどで、<br>ものづくりを支える工業系商社です。</p>
+      </div>
+      <div class="hero-visual" aria-label="工業用ゴムホースのイメージ">
+        <div class="hose-art"><div class="hose"></div><div class="hose"></div><div class="hose"></div><div class="fitting"></div></div>
+      </div>
+    </div>
+    <section id="products">
+      <h2 class="section-title">取扱商品</h2>
+      <div class="products">
+        <article class="product">
+          <div><h3>ゴムホース類</h3><p>各種ゴムホースを取り扱い、<br>現場のニーズにお応えします。</p></div>
+          <div class="product-visual"><div class="rubber-roll"></div><div class="rubber-roll"></div></div>
+        </article>
+        <article class="product">
+          <div><h3>パッキン・シール材</h3><p>ゴム・コルク・フェルトなど、<br>用途に応じた素材をご提供します。</p></div>
+          <div class="product-visual"><div class="gasket"></div></div>
+        </article>
+      </div>
+    </section>
+    <section class="about" id="business">
+      <h2 class="section-title">事業内容</h2>
+      <p>TAKEFORWARDは、工業用部材の商社として、ゴムホース類や各種パッキン・シール材を通じ、製造業の現場をサポートします。お客様の用途や課題に寄り添い、必要な商品をお届けします。</p>
+    </section>
+    <section id="about">
+      <h2 class="section-title">会社案内</h2>
+      <p>ものづくりの現場に寄り添い、確かな商品とサービスでお客様を支えます。</p>
+    </section>
+    <div class="contact" id="contact">
+      <h2>お問い合わせ</h2><p>商品についてのご相談・お見積りなど、お気軽にお問い合わせください。</p>
+      <a href="mailto:info@example.com">メールでお問い合わせ</a>
+      <p style="font-size:12px;margin-top:14px;">※公開前にメールアドレスを実際の連絡先へ変更してください。</p>
+    </div>
+  </main>
+  <footer>© TAKEFORWARD. All Rights Reserved.</footer>
+</body>
+</html>
